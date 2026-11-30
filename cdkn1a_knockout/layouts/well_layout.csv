@@ -1,0 +1,89 @@
+plate,well,well_id,row,col,genotype,stain_panel,protocol,treatment,compound_number,compound,detail,dose_mGy_per_h,replicate
+Control,A01,r01c01,A,1,WT,original_cp,,compound,1,DMSO,,,1
+Control,A02,r01c02,A,2,WT,original_cp,,compound,9,NVS-PAK1-1,,,1
+Control,A03,r01c03,A,3,WT,original_cp,,compound,17,Berberine chloride,,,1
+Control,A10,r01c10,A,10,KO,original_cp,,compound,1,DMSO,,,1
+Control,A11,r01c11,A,11,KO,original_cp,,compound,9,NVS-PAK1-1,,,1
+Control,A12,r01c12,A,12,KO,original_cp,,compound,17,Berberine chloride,,,1
+Control,B01,r02c01,B,1,WT,original_cp,,compound,2,AMG-900,,,1
+Control,B02,r02c02,B,2,WT,original_cp,,compound,10,Fenbendazole,,,1
+Control,B03,r02c03,B,3,WT,original_cp,,compound,18,Aloxistatin,,,1
+Control,B10,r02c10,B,10,KO,original_cp,,compound,2,AMG-900,,,1
+Control,B11,r02c11,B,11,KO,original_cp,,compound,10,Fenbendazole,,,1
+Control,B12,r02c12,B,12,KO,original_cp,,compound,18,Aloxistatin,,,1
+Control,C01,r03c01,C,1,WT,original_cp,,compound,3,Daporinad (FK-866),,,1
+Control,C02,r03c02,C,2,WT,original_cp,,compound,11,Tetrandrine,,,1
+Control,C03,r03c03,C,3,WT,original_cp,,untreated,,,labelled 0 on schematic,,1
+Control,C10,r03c10,C,10,KO,original_cp,,compound,3,Daporinad (FK-866),,,1
+Control,C11,r03c11,C,11,KO,original_cp,,compound,11,Tetrandrine,,,1
+Control,C12,r03c12,C,12,KO,original_cp,,untreated,,,labelled 0 on schematic,,1
+Control,D01,r04c01,D,1,WT,original_cp,,compound,4,CA-074 methyl ester,,,1
+Control,D02,r04c02,D,2,WT,original_cp,,compound,12,Etoposide,,,1
+Control,D03,r04c03,D,3,WT,original_cp,,untreated,,,labelled 0 on schematic,,2
+Control,D10,r04c10,D,10,KO,original_cp,,compound,4,CA-074 methyl ester,,,1
+Control,D11,r04c11,D,11,KO,original_cp,,compound,12,Etoposide,,,1
+Control,D12,r04c12,D,12,KO,original_cp,,untreated,,,labelled 0 on schematic,,2
+Control,E01,r05c01,E,1,WT,original_cp,,compound,5,TC-S 7004,,,1
+Control,E02,r05c02,E,2,WT,original_cp,,compound,13,Cytochalasin D,,,1
+Control,E03,r05c03,E,3,WT,caspase,,untreated,,,labelled 0 on schematic,,1
+Control,E10,r05c10,E,10,KO,original_cp,,compound,5,TC-S 7004,,,1
+Control,E11,r05c11,E,11,KO,original_cp,,compound,13,Cytochalasin D,,,1
+Control,E12,r05c12,E,12,KO,caspase,,untreated,,,labelled 0 on schematic,,1
+Control,F01,r06c01,F,1,WT,original_cp,,compound,6,LY2109761,,,1
+Control,F02,r06c02,F,2,WT,original_cp,,compound,14,Olaparib,,,1
+Control,F03,r06c03,F,3,WT,caspase,,untreated,,,labelled 0 on schematic,,2
+Control,F10,r06c10,F,10,KO,original_cp,,compound,6,LY2109761,,,1
+Control,F11,r06c11,F,11,KO,original_cp,,compound,14,Olaparib,,,1
+Control,F12,r06c12,F,12,KO,caspase,,untreated,,,labelled 0 on schematic,,2
+Control,G01,r07c01,G,1,WT,original_cp,,compound,7,Quinidine,,,1
+Control,G02,r07c02,G,2,WT,original_cp,,compound,15,(S)-(+)-Camptothecin,,,1
+Control,G03,r07c03,G,3,WT,caspase,,compound,1,DMSO,,,1
+Control,G10,r07c10,G,10,KO,original_cp,,compound,7,Quinidine,,,1
+Control,G11,r07c11,G,11,KO,original_cp,,compound,15,(S)-(+)-Camptothecin,,,1
+Control,G12,r07c12,G,12,KO,caspase,,compound,1,DMSO,,,1
+Control,H01,r08c01,H,1,WT,original_cp,,compound,8,Dexamethasone,,,1
+Control,H02,r08c02,H,2,WT,original_cp,,compound,16,Pyridostatin hydrochloride,,,1
+Control,H03,r08c03,H,3,WT,caspase,,compound,12,Etoposide,"100 uM, 48 h; caspase positive control",,1
+Control,H10,r08c10,H,10,KO,original_cp,,compound,8,Dexamethasone,,,1
+Control,H11,r08c11,H,11,KO,original_cp,,compound,16,Pyridostatin hydrochloride,,,1
+Control,H12,r08c12,H,12,KO,caspase,,compound,12,Etoposide,"100 uM, 48 h; caspase positive control",,1
+Plate3,A02,r01c02,A,2,WT,original_cp,original,radiation,,,,1,1
+Plate3,A07,r01c07,A,7,WT,original_cp,original,radiation,,,,0.1,1
+Plate3,A12,r01c12,A,12,WT,original_cp,original,radiation,,,,0.001,1
+Plate3,B01,r02c01,B,1,WT,original_cp,original,radiation,,,,1,2
+Plate3,B06,r02c06,B,6,WT,original_cp,original,radiation,,,,0.1,2
+Plate3,B11,r02c11,B,11,WT,original_cp,original,radiation,,,,0.001,2
+Plate3,C02,r03c02,C,2,WT,caspase,original,radiation,,,,1,1
+Plate3,C07,r03c07,C,7,WT,caspase,original,radiation,,,,0.1,1
+Plate3,C12,r03c12,C,12,WT,caspase,original,radiation,,,,0.001,1
+Plate3,D01,r04c01,D,1,WT,caspase,original,radiation,,,,1,2
+Plate3,D06,r04c06,D,6,WT,caspase,original,radiation,,,,0.1,2
+Plate3,D11,r04c11,D,11,WT,caspase,original,radiation,,,,0.001,2
+Plate3,G02,r07c02,G,2,WT,original_cp,original,radiation,,,,2,1
+Plate3,G04,r07c04,G,4,WT,caspase,original,radiation,,,,2,1
+Plate3,G10,r07c10,G,10,WT,original_cp,original,radiation,,,,0.01,1
+Plate3,G12,r07c12,G,12,WT,caspase,original,radiation,,,,0.01,1
+Plate3,H01,r08c01,H,1,WT,original_cp,original,radiation,,,,2,2
+Plate3,H03,r08c03,H,3,WT,caspase,original,radiation,,,,2,2
+Plate3,H09,r08c09,H,9,WT,original_cp,original,radiation,,,,0.01,2
+Plate3,H11,r08c11,H,11,WT,caspase,original,radiation,,,,0.01,2
+Plate8,A02,r01c02,A,2,KO,original_cp,new,radiation,,,,1,1
+Plate8,A07,r01c07,A,7,KO,original_cp,new,radiation,,,,0.1,1
+Plate8,A12,r01c12,A,12,KO,original_cp,new,radiation,,,,0.001,1
+Plate8,B01,r02c01,B,1,KO,original_cp,new,radiation,,,,1,2
+Plate8,B06,r02c06,B,6,KO,original_cp,new,radiation,,,,0.1,2
+Plate8,B11,r02c11,B,11,KO,original_cp,new,radiation,,,,0.001,2
+Plate8,C02,r03c02,C,2,KO,caspase,new,radiation,,,,1,1
+Plate8,C07,r03c07,C,7,KO,caspase,new,radiation,,,,0.1,1
+Plate8,C12,r03c12,C,12,KO,caspase,new,radiation,,,,0.001,1
+Plate8,D01,r04c01,D,1,KO,caspase,new,radiation,,,,1,2
+Plate8,D06,r04c06,D,6,KO,caspase,new,radiation,,,,0.1,2
+Plate8,D11,r04c11,D,11,KO,caspase,new,radiation,,,,0.001,2
+Plate8,G02,r07c02,G,2,KO,original_cp,new,radiation,,,,2,1
+Plate8,G04,r07c04,G,4,KO,caspase,new,radiation,,,,2,1
+Plate8,G09,r07c09,G,9,KO,original_cp,new,radiation,,,,0.01,1
+Plate8,G11,r07c11,G,11,KO,caspase,new,radiation,,,,0.01,1
+Plate8,H01,r08c01,H,1,KO,original_cp,new,radiation,,,,2,2
+Plate8,H03,r08c03,H,3,KO,caspase,new,radiation,,,,2,2
+Plate8,H10,r08c10,H,10,KO,original_cp,new,radiation,,,,0.01,2
+Plate8,H12,r08c12,H,12,KO,caspase,new,radiation,,,,0.01,2

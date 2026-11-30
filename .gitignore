@@ -1,0 +1,20 @@
+# local cluster settings
+config.sh
+
+# data and run outputs never go in git
+*.tif
+*.tiff
+*.zip
+*.h5
+loaddata/
+staged/
+runs/
+output/
+logs/
+merged/
+chunk_*/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

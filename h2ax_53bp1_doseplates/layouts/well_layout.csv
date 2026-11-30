@@ -1,0 +1,289 @@
+plate_id,well_rc,well_name,row,col,stain,compound,concentration,concentration_unit,treatment_label,cell_type,dmso_nonzero_concentration,layout_override,acquisition_relpath
+P1,r01c01,A01,1,1,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c02,A02,1,2,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c03,A03,1,3,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c04,A04,1,4,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c05,A05,1,5,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c06,A06,1,6,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c07,A07,1,7,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c08,A08,1,8,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c09,A09,1,9,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c10,A10,1,10,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c11,A11,1,11,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r01c12,A12,1,12,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c01,B01,2,1,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c02,B02,2,2,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c03,B03,2,3,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c04,B04,2,4,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c05,B05,2,5,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c06,B06,2,6,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c07,B07,2,7,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c08,B08,2,8,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c09,B09,2,9,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c10,B10,2,10,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c11,B11,2,11,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r02c12,B12,2,12,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c01,C01,3,1,H2Ax 488 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c02,C02,3,2,H2Ax 488 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c03,C03,3,3,H2Ax 488 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c04,C04,3,4,H2Ax 488 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c05,C05,3,5,H2Ax 488 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c06,C06,3,6,H2Ax 488 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c07,C07,3,7,H2Ax 488 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c08,C08,3,8,H2Ax 488 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c09,C09,3,9,H2Ax 488 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c10,C10,3,10,H2Ax 488 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c11,C11,3,11,H2Ax 488 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r03c12,C12,3,12,H2Ax 488 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c01,D01,4,1,H2Ax 488 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c02,D02,4,2,H2Ax 488 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c03,D03,4,3,H2Ax 488 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c04,D04,4,4,H2Ax 488 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c05,D05,4,5,H2Ax 488 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c06,D06,4,6,H2Ax 488 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c07,D07,4,7,H2Ax 488 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c08,D08,4,8,H2Ax 488 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c09,D09,4,9,H2Ax 488 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c10,D10,4,10,H2Ax 488 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c11,D11,4,11,H2Ax 488 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r04c12,D12,4,12,H2Ax 488 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c01,E01,5,1,H2Ax 488 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c02,E02,5,2,H2Ax 488 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c03,E03,5,3,H2Ax 488 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c04,E04,5,4,H2Ax 488 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c05,E05,5,5,H2Ax 488 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c06,E06,5,6,H2Ax 488 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c07,E07,5,7,H2Ax 488 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c08,E08,5,8,H2Ax 488 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c09,E09,5,9,H2Ax 488 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c10,E10,5,10,H2Ax 488 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c11,E11,5,11,H2Ax 488 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r05c12,E12,5,12,H2Ax 488 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c01,F01,6,1,H2Ax 488 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c02,F02,6,2,H2Ax 488 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c03,F03,6,3,H2Ax 488 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c04,F04,6,4,H2Ax 488 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c05,F05,6,5,H2Ax 488 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c06,F06,6,6,H2Ax 488 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c07,F07,6,7,H2Ax 488 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c08,F08,6,8,H2Ax 488 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c09,F09,6,9,H2Ax 488 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c10,F10,6,10,H2Ax 488 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c11,F11,6,11,H2Ax 488 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r06c12,F12,6,12,H2Ax 488 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c01,G01,7,1,H2Ax 488 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c02,G02,7,2,H2Ax 488 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c03,G03,7,3,H2Ax 488 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c04,G04,7,4,H2Ax 488 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c05,G05,7,5,H2Ax 488 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c06,G06,7,6,H2Ax 488 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c07,G07,7,7,H2Ax 488 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c08,G08,7,8,H2Ax 488 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c09,G09,7,9,H2Ax 488 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c10,G10,7,10,H2Ax 488 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c11,G11,7,11,H2Ax 488 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r07c12,G12,7,12,H2Ax 488 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c01,H01,8,1,H2Ax 488 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c02,H02,8,2,H2Ax 488 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c03,H03,8,3,H2Ax 488 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c04,H04,8,4,H2Ax 488 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c05,H05,8,5,H2Ax 488 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c06,H06,8,6,H2Ax 488 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c07,H07,8,7,H2Ax 488 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c08,H08,8,8,H2Ax 488 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c09,H09,8,9,H2Ax 488 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c10,H10,8,10,H2Ax 488 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c11,H11,8,11,H2Ax 488 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P1,r08c12,H12,8,12,H2Ax 488 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P1_H2Ax__2026-09-11T16_40_58-Measurement 1
+P2,r01c01,A01,1,1,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c02,A02,1,2,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c03,A03,1,3,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c04,A04,1,4,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c05,A05,1,5,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c06,A06,1,6,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c07,A07,1,7,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c08,A08,1,8,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c09,A09,1,9,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c10,A10,1,10,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c11,A11,1,11,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r01c12,A12,1,12,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c01,B01,2,1,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c02,B02,2,2,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c03,B03,2,3,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c04,B04,2,4,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c05,B05,2,5,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c06,B06,2,6,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c07,B07,2,7,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c08,B08,2,8,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c09,B09,2,9,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c10,B10,2,10,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c11,B11,2,11,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r02c12,B12,2,12,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c01,C01,3,1,53BP1 641 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c02,C02,3,2,53BP1 641 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c03,C03,3,3,53BP1 641 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c04,C04,3,4,53BP1 641 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c05,C05,3,5,53BP1 641 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c06,C06,3,6,53BP1 641 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c07,C07,3,7,53BP1 641 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c08,C08,3,8,53BP1 641 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c09,C09,3,9,53BP1 641 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c10,C10,3,10,53BP1 641 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c11,C11,3,11,53BP1 641 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r03c12,C12,3,12,53BP1 641 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c01,D01,4,1,53BP1 641 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c02,D02,4,2,53BP1 641 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c03,D03,4,3,53BP1 641 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c04,D04,4,4,53BP1 641 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c05,D05,4,5,53BP1 641 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c06,D06,4,6,53BP1 641 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c07,D07,4,7,53BP1 641 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c08,D08,4,8,53BP1 641 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c09,D09,4,9,53BP1 641 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c10,D10,4,10,53BP1 641 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c11,D11,4,11,53BP1 641 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r04c12,D12,4,12,53BP1 641 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c01,E01,5,1,53BP1 641 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c02,E02,5,2,53BP1 641 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c03,E03,5,3,53BP1 641 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c04,E04,5,4,53BP1 641 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c05,E05,5,5,53BP1 641 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c06,E06,5,6,53BP1 641 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c07,E07,5,7,53BP1 641 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c08,E08,5,8,53BP1 641 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c09,E09,5,9,53BP1 641 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c10,E10,5,10,53BP1 641 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c11,E11,5,11,53BP1 641 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r05c12,E12,5,12,53BP1 641 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c01,F01,6,1,53BP1 641 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c02,F02,6,2,53BP1 641 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c03,F03,6,3,53BP1 641 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c04,F04,6,4,53BP1 641 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c05,F05,6,5,53BP1 641 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c06,F06,6,6,53BP1 641 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c07,F07,6,7,53BP1 641 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c08,F08,6,8,53BP1 641 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c09,F09,6,9,53BP1 641 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c10,F10,6,10,53BP1 641 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c11,F11,6,11,53BP1 641 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r06c12,F12,6,12,53BP1 641 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c01,G01,7,1,53BP1 641 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c02,G02,7,2,53BP1 641 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c03,G03,7,3,53BP1 641 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c04,G04,7,4,53BP1 641 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c05,G05,7,5,53BP1 641 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c06,G06,7,6,53BP1 641 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c07,G07,7,7,53BP1 641 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c08,G08,7,8,53BP1 641 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c09,G09,7,9,53BP1 641 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c10,G10,7,10,53BP1 641 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c11,G11,7,11,53BP1 641 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r07c12,G12,7,12,53BP1 641 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c01,H01,8,1,53BP1 641 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c02,H02,8,2,53BP1 641 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c03,H03,8,3,53BP1 641 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c04,H04,8,4,53BP1 641 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c05,H05,8,5,53BP1 641 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c06,H06,8,6,53BP1 641 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c07,H07,8,7,53BP1 641 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c08,H08,8,8,53BP1 641 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c09,H09,8,9,53BP1 641 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c10,H10,8,10,53BP1 641 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c11,H11,8,11,53BP1 641 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P2,r08c12,H12,8,12,53BP1 641 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P2_53BP1__2026-09-11T18_29_42-Measurement 1
+P3,r01c01,A01,1,1,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c02,A02,1,2,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c03,A03,1,3,NucStainOnly,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c04,A04,1,4,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c05,A05,1,5,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c06,A06,1,6,NucStainOnly,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c07,A07,1,7,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c08,A08,1,8,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c09,A09,1,9,NucStainOnly,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c10,A10,1,10,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c11,A11,1,11,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r01c12,A12,1,12,NucStainOnly,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c01,B01,2,1,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c02,B02,2,2,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c03,B03,2,3,NucStainOnly,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c04,B04,2,4,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c05,B05,2,5,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c06,B06,2,6,NucStainOnly,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c07,B07,2,7,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c08,B08,2,8,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c09,B09,2,9,NucStainOnly,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c10,B10,2,10,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c11,B11,2,11,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r02c12,B12,2,12,NucStainOnly,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c01,C01,3,1,H2Ax 488 53BP1 641 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c02,C02,3,2,H2Ax 488 53BP1 641 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c03,C03,3,3,H2Ax 488 53BP1 641 1:50,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c04,C04,3,4,H2Ax 488 53BP1 641 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c05,C05,3,5,H2Ax 488 53BP1 641 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c06,C06,3,6,H2Ax 488 53BP1 641 1:50,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c07,C07,3,7,H2Ax 488 53BP1 641 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c08,C08,3,8,H2Ax 488 53BP1 641 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c09,C09,3,9,H2Ax 488 53BP1 641 1:50,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c10,C10,3,10,H2Ax 488 53BP1 641 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c11,C11,3,11,H2Ax 488 53BP1 641 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r03c12,C12,3,12,H2Ax 488 53BP1 641 1:50,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c01,D01,4,1,H2Ax 488 53BP1 641 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c02,D02,4,2,H2Ax 488 53BP1 641 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c03,D03,4,3,H2Ax 488 53BP1 641 1:50,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c04,D04,4,4,H2Ax 488 53BP1 641 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c05,D05,4,5,H2Ax 488 53BP1 641 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c06,D06,4,6,H2Ax 488 53BP1 641 1:50,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c07,D07,4,7,H2Ax 488 53BP1 641 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c08,D08,4,8,H2Ax 488 53BP1 641 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c09,D09,4,9,H2Ax 488 53BP1 641 1:50,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c10,D10,4,10,H2Ax 488 53BP1 641 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c11,D11,4,11,H2Ax 488 53BP1 641 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r04c12,D12,4,12,H2Ax 488 53BP1 641 1:50,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c01,E01,5,1,H2Ax 488 53BP1 641 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c02,E02,5,2,H2Ax 488 53BP1 641 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c03,E03,5,3,H2Ax 488 53BP1 641 1:100,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c04,E04,5,4,H2Ax 488 53BP1 641 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c05,E05,5,5,H2Ax 488 53BP1 641 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c06,E06,5,6,H2Ax 488 53BP1 641 1:100,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c07,E07,5,7,H2Ax 488 53BP1 641 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c08,E08,5,8,H2Ax 488 53BP1 641 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c09,E09,5,9,H2Ax 488 53BP1 641 1:100,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c10,E10,5,10,H2Ax 488 53BP1 641 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c11,E11,5,11,H2Ax 488 53BP1 641 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r05c12,E12,5,12,H2Ax 488 53BP1 641 1:100,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c01,F01,6,1,H2Ax 488 53BP1 641 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c02,F02,6,2,H2Ax 488 53BP1 641 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c03,F03,6,3,H2Ax 488 53BP1 641 1:100,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c04,F04,6,4,H2Ax 488 53BP1 641 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c05,F05,6,5,H2Ax 488 53BP1 641 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c06,F06,6,6,H2Ax 488 53BP1 641 1:100,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c07,F07,6,7,H2Ax 488 53BP1 641 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c08,F08,6,8,H2Ax 488 53BP1 641 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c09,F09,6,9,H2Ax 488 53BP1 641 1:100,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c10,F10,6,10,H2Ax 488 53BP1 641 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c11,F11,6,11,H2Ax 488 53BP1 641 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r06c12,F12,6,12,H2Ax 488 53BP1 641 1:100,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c01,G01,7,1,H2Ax 488 53BP1 641 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c02,G02,7,2,H2Ax 488 53BP1 641 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c03,G03,7,3,H2Ax 488 53BP1 641 1:500,DMSO,0.0,uM,Neg C 0uM,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c04,G04,7,4,H2Ax 488 53BP1 641 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c05,G05,7,5,H2Ax 488 53BP1 641 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c06,G06,7,6,H2Ax 488 53BP1 641 1:500,DMSO,0.1,percent,0.1% DMSO,RPE-1,True,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c07,G07,7,7,H2Ax 488 53BP1 641 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c08,G08,7,8,H2Ax 488 53BP1 641 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c09,G09,7,9,H2Ax 488 53BP1 641 1:500,DMSO,1.5,percent,1.5% DMSO,RPE-1,True,H2Ax_53BP1_xlsx,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c10,G10,7,10,H2Ax 488 53BP1 641 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c11,G11,7,11,H2Ax 488 53BP1 641 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r07c12,G12,7,12,H2Ax 488 53BP1 641 1:500,Etoposide,0.1,uM,0.1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c01,H01,8,1,H2Ax 488 53BP1 641 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c02,H02,8,2,H2Ax 488 53BP1 641 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c03,H03,8,3,H2Ax 488 53BP1 641 1:500,Etoposide,1.0,uM,1uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c04,H04,8,4,H2Ax 488 53BP1 641 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c05,H05,8,5,H2Ax 488 53BP1 641 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c06,H06,8,6,H2Ax 488 53BP1 641 1:500,Etoposide,10.0,uM,10uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c07,H07,8,7,H2Ax 488 53BP1 641 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c08,H08,8,8,H2Ax 488 53BP1 641 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c09,H09,8,9,H2Ax 488 53BP1 641 1:500,Etoposide,50.0,uM,50uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c10,H10,8,10,H2Ax 488 53BP1 641 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c11,H11,8,11,H2Ax 488 53BP1 641 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1
+P3,r08c12,H12,8,12,H2Ax 488 53BP1 641 1:500,Etoposide,100.0,uM,100uM E,RPE-1,False,,20260911_20x_ANL_CellPainting_RPE-1_DosePlates_P3_Both__2026-09-11T20_18_34-Measurement 1

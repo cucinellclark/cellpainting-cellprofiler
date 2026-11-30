@@ -1,0 +1,14 @@
+# One env runs both CellProfiler and the small helper scripts in this repo.
+#   conda env create -f environment.yml
+# CellProfiler 4.2.8.1 pins python 3.9, numpy 1.24 and scikit-image 0.18.
+name: cellprofiler
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.9
+  - cellprofiler=4.2.8.1
+  - numpy=1.24
+  - pandas
+  - tifffile
+  - imagecodecs   # tifffile needs it to read the LZW-compressed Opera Phenix TIFFs
